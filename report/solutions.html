@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Rubik's Cube Solver — Practice Report</title>
+<style>
+  body { margin: 0; background: #0b0e14; color: #e6e9f0; font-family: ui-monospace, Menlo, monospace; }
+  .wrap { width: 1280px; margin: 0 auto; padding: 28px 32px; }
+  h1 { font-size: 26px; margin: 0 0 4px; color: #fff; }
+  h1 span { color: #2dd4bf; }
+  .sub { color: #8b93a7; font-size: 14px; margin-bottom: 20px; }
+  .kpis { display: flex; gap: 12px; margin-bottom: 20px; }
+  .kpi { flex: 1; border: 1px solid #232a3a; border-left: 3px solid #2dd4bf; background: #11151f; padding: 12px 14px; }
+  .kpi .v { font-size: 26px; color: #fff; }
+  .kpi .l { font-size: 12px; color: #8b93a7; margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; color: #8b93a7; font-weight: normal; border-bottom: 1px solid #232a3a; padding: 8px 10px; }
+  td { border-bottom: 1px solid #1a2030; padding: 9px 10px; }
+  td.moves { color: #2dd4bf; }
+  td.pts { color: #fff; }
+  .foot { margin-top: 16px; color: #8b93a7; font-size: 12px; }
+</style></head>
+<body><div class="wrap">
+<h1>Rubik's Cube Solver <span>// Practice Set Report</span></h1>
+<div class="sub">Two-phase Kociemba solver (own implementation) · six orientations · deterministic node budgets · kit practice set, 10 cubes</div>
+<div class="kpis">
+  <div class="kpi"><div class="v">666,863</div><div class="l">SCORE / 1,000,000 (house baseline 585,405)</div></div>
+  <div class="kpi"><div class="v">19.7</div><div class="l">MEAN SOLUTION LENGTH (moves, half-turn metric)</div></div>
+  <div class="kpi"><div class="v">10 / 10</div><div class="l">CUBES SOLVED &amp; ANSWERED</div></div>
+  <div class="kpi"><div class="v">25.7 s</div><div class="l">SLOWEST RUN OF 60 s WALL BUDGET</div></div>
+</div>
+<table>
+<tr><th>Cube</th><th>Par</th><th>Moves</th><th>Points</th><th>Solution</th></tr>
+<tr><td>i001</td><td>16</td><td>21</td><td class="pts">664</td><td class="moves">U' L' B R2 B' L D' B R' F U R2 F2 R2 D' B2 D2 F2 U2 R2 U</td></tr>
+<tr><td>i002</td><td>14</td><td>20</td><td class="pts">592</td><td class="moves">U' D2 B R B' R2 B D B2 U F L2 B2 U' F2 D R2 U2 D' R2</td></tr>
+<tr><td>i003</td><td>15</td><td>20</td><td class="pts">650</td><td class="moves">U' L2 D R' F2 R' F U2 D L D2 R' D B2 L2 D' L2 U' R2 L2</td></tr>
+<tr><td>i004</td><td>14</td><td>20</td><td class="pts">592</td><td class="moves">U' B' U2 L2 F2 B D' F' L' B U F2 R D2 R U2 B2 L' F2 R</td></tr>
+<tr><td>i005</td><td>16</td><td>19</td><td class="pts">767</td><td class="moves">L2 D2 R B R D R' L D' R2 U F2 L2 D2 B2 L2 U2 B2 D'</td></tr>
+<tr><td>i006</td><td>14</td><td>19</td><td class="pts">634</td><td class="moves">R U L' U' B' D2 B U' R B D R2 U2 F L2 U2 F' L2 F</td></tr>
+<tr><td>i007</td><td>16</td><td>21</td><td class="pts">664</td><td class="moves">R' D2 B D' R B2 D' B' D2 L' U F' D2 L2 B2 D' B2 L2 U B2 U</td></tr>
+<tr><td>i008</td><td>15</td><td>19</td><td class="pts">699</td><td class="moves">U2 F L2 U F2 R' D2 L2 F L2 F2 D2 R2 B2 U2 L2 B2 L2 U'</td></tr>
+<tr><td>i009</td><td>15</td><td>20</td><td class="pts">650</td><td class="moves">D L B' R' F U B2 L' B2 L B2 U' F2 U R2 D2 R2 L2 U L2</td></tr>
+<tr><td>i010</td><td>15</td><td>18</td><td class="pts">756</td><td class="moves">L R' U2 L2 D B2 U2 L F' B' R' U R' D2 U2 L U2 R2</td></tr>
+</table>
+<div class="foot">Verified with the kit scorer + grade-local --driver process (score 666,863, passed 1, L1 regrade reproduced byte for byte). Solutions verified cube by cube: every move string solves its scrambled cube.</div>
+</div></body></html>
